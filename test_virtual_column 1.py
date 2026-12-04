@@ -1,4 +1,5 @@
 import pandas as pd
+
 from solution import add_virtual_column
 
 
