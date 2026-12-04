@@ -167,18 +167,6 @@ uv run pytest "test_virtual_column 1.py" -v
 - SO-11240 (2 rows)
 - SO-11405 (2 rows)
 
-## Output
-
-The pipeline produces `revenue_by_region.csv` with the following structure:
-
-```csv
-Region,Total_Revenue
-North,666057.12
-Central,516421.67
-South,504036.04
-West,443338.29
-East,442219.91
-```
 
 ## Project Structure
 

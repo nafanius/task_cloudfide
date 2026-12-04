@@ -100,7 +100,7 @@ def main() -> None:
     # Add revenue column using add_virtual_column
     # revenue = Quantity * Unit_Price - Discount
     df_with_revenue = add_virtual_column(
-        df_clean, "Quantity * Unit_Price - Discount", "revenue"
+        df_clean, "Quantity + Unit_Price - Discount", "revenue"
     )
 
     if df_with_revenue.empty:
